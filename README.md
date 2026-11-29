@@ -55,10 +55,10 @@ Hinina 是一个面向XCPC竞赛的桌面客户端。它把登录、题目、代
 
 仓库内建并已接入的适配器是：
 
-- [HOJ](https://github.com/HOJ-Inc/HOJ)
-- [Hydro](https://github.com/hydro-dev/Hydro)
+- [HOJ](https://github.com/HimitZH/HOJ) 4.6，已在校赛实测无问题
+- [Hydro](https://github.com/hydro-dev/Hydro) 5.0.7
 
-不同 OJ 的登录方式、题目编号和评测状态由适配器处理，工作台使用统一的数据结构。实际可用的功能还取决于服务器版本和比赛配置。
+不同 OJ 的登录方式、题目编号和评测状态由适配器处理，工作台使用统一的数据结构。版本号为适配开发所依据的服务端版本，实际可用的功能还取决于服务器版本和比赛配置。
 
 ## 开始开发
 
